@@ -1,0 +1,54 @@
+sudo nano /etc/nginx/nginx.conf
+ls -l /data/mephi-web/
+ls -l /data/mephi-web
+ls -Z /data/mephi-web/
+sudo semanage
+sudo semanage fcontext -a -t httpd_sys_content_t "/data/mephi-web(/.*)?"
+sudo resorecon -Rv /data/mephi-web
+sudo restorecon -Rv /data/mephi-web
+curl http://localhost
+ip a s
+sudo firewall-cmd --permanent --add-service=http
+sudo firewall-cmd --reload
+curl http://192.168.0.100
+cls
+clear
+curl http://192.168.0.100
+sudo dnf install -y git
+ls
+mkdir session
+cd ./network_check.txt ./session
+cp ./network_check.txt ./session
+ls
+cd ./session
+ls
+journalctl -u nginx --since "5 minutes ago" > ./nginx_recent_logs.txt
+cat ./nginx_recent_logs.txt
+cat ./nginx_recent_logs1.txt
+journalctl -u nginx --since "5 min ago" > ./nginx_recent_logs.txt
+cat ./nginx_recent_logs1.txt
+cat ./nginx_recent_logs.txt
+cp /tmp/nginx_recent_logs.txt ./
+ls
+cat ./nginx_recent_logs.txt
+ls
+history > ./project_history.txt
+nano ./project_history.txt
+cls
+clear
+cp ~/.bash_history ./project_history
+ls ~
+ls -la ~
+ls .bashrc/
+ls ~/.bashrc/
+cat ~/.bashrc
+echo $HISTFILE
+cp $HISTFILE ./
+cd ..
+;a
+ls
+cd ..
+ls
+cd ./andrey
+ls
+history -a
